@@ -1,0 +1,238 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="669.3333333333333,2484.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="NewsChannel_name" />
+      <Variable x:TypeArguments="sd:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="574,278" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Enter the news website name" Title="News Fetcher Box" TopMost="False">
+      <ui:InputDialog.Result>
+        <OutArgument x:TypeArguments="x:String">[NewsChannel_name]</OutArgument>
+      </ui:InputDialog.Result>
+    </ui:InputDialog>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="574,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[NewsChannel_name]" />
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome New Tab" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="574,600" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="7ac4043c-89e8-46a6-a8b5-50b81da7cd8c" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,348.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'editable text Address a…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,286" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="HardwareEvents" ScopeIdentifier="7ac4043c-89e8-46a6-a8b5-50b81da7cd8c" Text="https://timesofindia.indiatimes.com/" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="newtab" CVScreenId="e1527296-dc05-4c4a-92ec-2310f110eba9" ContentHash="sp8soj6MG0mZ7zalI2KEpQ" CvElementArea="183, 77, 1538, 53" CvType="InputBox" DesignTimeRectangle="246, 87, 1412, 37" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='New Tab - Google Chrome - 0111_PROTYASHA' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Address and search bar' role='editable text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="48acff6d-4f87-4de5-99c2-2ac5090e7826" InformativeScreenshot="16e238534da4a0eb0e9de6f7a3f353dc.png" Reference="B75FvEBI8kSzdqyS1llx2Q/04sN292HlUWwX8wmEpBmZw" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='New Tab - Google Chrome' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-11, -11, 1942, 1222" BrowserType="Chrome" ContentHash="FwALp921w0yFY3tnMe-GNg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAA2zSURBVGhDvZcJUBRXGoDHiIoniBpQAYdDOYdTRASGAZRTBY0iJhFItnKYy91Eg4IwumpiEpVDFJVDjZpsvFBzGQMMZxKPhLhViW6iohFRS2GAeCA9vH/rf6+76elBNKnsvqqv/v/9r2f6+1+/HlGh+AvGcLP+lsk2VmlrJtnl7FQ5lZ2Z5tV4IdRHfzNiMtyMCIALal/96SDPxjI/F92aiXY50WMsE23NByoHDRhm4aWMTlkQ8s6RV2L3nk+fe7wDeSV2z7mk4HVlXhOiF+E18vv9JQOlX7KzXlLmM0kniLIoycOFOeNGuD/lUmQ4HJi1lmjnV3RnL6iBvsiY9/X9aN/Xc4eaW1nLHf7UQPFlynHaX0O9W2+G+xMqpvEzjigezqK0hnwXtYismX/CRPRRpM/9st1lfEiC3OcPjWXKsdpfxaMh7GiPHK2F+RFhp6+H+ZHrYb503qyZDMfiMyE7qdpE7nHJSqomoe4pKxWKfv3kbn0OPK8Vkz0acDcpKCiLgiiNGn+4rvHjwWv8oSrmRROhP4uPQ9xzcseHjiTr0am/hHjrRUGNHxXqEZXK8oT5QTOi9iXNah9yesYC0CbpTESy+KexaqEx2oXG63Iy51d2OVoHzJC7moylE2y0gqwgJuwuyrHow2IYW6fyah/SHObLRz8oTdhiIpGVxGLG3CpYGlcBb8aUiyyLrzBpUg7+csl9jcZb9jZa6e4KMmxn+VztS+fXQnlhzNW+FLqm9oVfNerez31yDayYo4Mty85A7dHf4NSJZjhd3gzfHb8GB/LOwcp5VbByHvuc0KwUfB+GmY8aK/emI8l6VGozlZIcB37ORHlBPjJpH2yE5SHeRIgnol81uTmCx+StuAo4vPU84Pj28yao/+wqfPN5E9xp74Jzp29BxhwdZC2ohuxeGkD8nRJelrvTF/ZckKqVCob6EJRAUemuMmkfXpTFJiGnTfhAUyijMLGEyG9MSa6BpfHlcLDgHNzteADL4ivp8Xkj4gTkLjlFmyrW/ghvz6qk15p8fkENPKPecFzurzgZ6N5otIsohDkvJI00D/YigqxICOJN45r5X5ncGGFPoBwObTkP9+92gTa5BlbOr6LvBB4frssA+3N/pu+H8FLLeXvOF21G8m/aWWvFXZSJGwuinARsQla7ysdVST0vpLyBpfEV9Al03uPgvRe+hXeer4e1qXX0nTAYumH9C99AxlzTXy+BjHnlnaL8wNFDlB/8Q9Ozm8Fe5GqwF2tAFOrJcY1GgWkq0hQTDO0lhdD5w2ngmq/RY7D6mVqTG0sbwF0m3QRuN9+DW813oeXGPbhx5Q7s/OdZSJ/Njk9vLzFi9ASUL/vtUu9KhB/iAsTdMxbkhYO9eITcG67Pi6HSvY2Nr540ubG0AeEJbHj5O1j/wrcUPEbpCTp6rB72M4rgH4Bs90cNUfp9NBf8P5oLi9dGiWK/TVPJpBm/CQR5En3ue9Dd0WEk3awn8NmPD6BI1wnvpP/b5MYU+hKzBu793gUr51fD8kQdZD5VxRoU5R/egPhvgZXaPs1nXwLx3ZcIfvvmwBfzA3lBFaFxmoCKSmN+JciTtBVvNRL/tOEBvLzrDgRo22DKqnYa57/+q8mNqSD/Epdt+w8AEFi1sJY2Iaw/Sh4Rf0Zd14U3+OxNICiPjaS8H8NkeekrU1FaBVcEglTQmrtesuPd8NJOJj55VRsErGqDyZhr2yBs+Q2TG1OSa+gZL119Fs7W3uR/hfoWlmM5dKySHh/vPbOJ994E4rs3EXz2JgLGgpeCyZWpHuRKkCcVxvwyP29KjCLCsUH5WTkdojDin90Dzhc//4PJzYUXE48MNtLXWe+NvSs2g+XQJywVI/ytE3z2JICc4JLZ8JNaRS4Hojg24QkYLwe6k98/OyLu/oulv4N/tl5CG/hr28BPUgtLvw6Zyaa/RoI07r50/ihWP10BLV8FQ0qsRZpi3NMeOd4fzgZGAo3YgNeHs8j610NF6cZAD2ic6gFNc6JE+WMND6ho77AmBBKWXDQRkQvL5w/jTPFzwH3jChvfeDJX4bQ8SOe1ezaods8i0iZUu2cSrJ+c4QNUnqdl07tiA/Eb28E3S99DtiTvhQWLz5vI/FHKNy0Drt6FcPWucOhd2yMKtw2RjV67Z0FvqHbNJAvXRZLGADdyKcCNNE5xh/vfs79Tzl83gE+WnoJyQt43rRDzj8uwYmGdidijWLvoK/h5zzzg6icSxFA/CS4edGhUeO6KJ167ZgGiosykOdYxx9qxBF/awKUp7uJvfuXPXeCd1cpYycesVirKorQmrethavoNePG5BhPJh7EnfTO0HA8Ers6ZcHUTaTTUO8OtLx30CtXOmeC5M55gfBiR+TFwabIruejvQoTjU1h5H7xWtooIska1XnLaLJ+Hv3kVkhafh7VLf4S8v5+GtSl1sObZE5D70n7Y/XYBKd/4Flz4JA5QlqtzJIY6JzDUOdM5zeudQeGxM4540iakxINnaTzNPUrjiHtpHMn921S46O8qNrC14p6RrICqj7l8TajhdwkDRXtkBRwZ9U64DlytAzHUO9Jc4VYQrXcvjSUeKFwaD5hj9CiJo3Osu5fEkimFMXA22B245iZ6oyM/dIIqsxU8M1toRBEapbksCtd6yq6r+LmLt2+nUijL1SoJV+cACGvAgdZoZDmtKZzf1zSiJOJWEktE8ZI4Eawjy5cEw70zJ+m9rum7qRCDyfWOfE0+b4FzzQb6naTtWyplqFVSwR7sCdZ66vYEubB/fKPC9lW/MvfiOHDnZd2LY41yt+IYgtB6cRycObhDfNxpxe3gkdkCHpmtfPzjRG1oE7+v++Jq4GongEEGV2sPXI0d4WoRe3Fenm+tU9gku+cwOSZLm+HniGtRNHGjMYYgyTkJ4g3Lvn8A7hkt4J7Jk8GkaO0RCNeVfd8pfp/hVBDham2JgQpitEVplKVzFnlq7WDjaxa5Coug8WkoSUWLYgChzRQJsBqDzU82nxVvmlrUAW4ZLSIo5ZZxWxSVrhlf0wKpRe3i95CbBwRRnvGEqxlHWLQFA63h3BYMtYzZIeYJiv6DzSyp3I4YcNkRRZtwpXk0wSgFa3hN5Mep0PHgDr1xU2s3TH9fD64Zt6m46woWe/IWsYbXCLXpH+ihSd9Nv6Oj8w4YTgWiLBOtHktzjAZppIzj18cSpXV/Jf1z2u6tAJ3rjmheNBpctkcROt8u1Fidzvnaum8Kxd3DJlKK2qmcCXwDUhYVtdPPCKPtl9W8FMrZEErNWKxJ5jbEUDMWEKx/Xzy6QfzvpGWk/RKX7SjOmLRtBumZRxnV6do2Vtt8Zo8ogePwmU6IeK8VJq24DS4rbotRYNGONjgsOfM4Dp0tgVYdHg9RWII1MdRI5wxDtQ0sijZPFRt4wtzM0jknXD9x2wyCUEFeEuMkHlzDKK3hk8AjIB3nrhng658eQP7Xd2Fz+V04fOa+0Y7j6Oj8HdbVF8KBY27AVT+Ju4zCfG4NBpoLPAmG6ieBqxpDEFwTj48wrGY6agWpSYVRMLFwOplUOAMo26LAmZ87b51Om8D5RH49bO8z5ND5r4wE+xrfXfsRwvY8Q8KK1QTlRKpGE4o4H0Ph5YGrGoUNQEn68J1G8jjwKThu0LQKYhO3zgAaaT7daI7S4hzX+Llmz7Owrq6QCl7tuCEKY461/FMfgn9pIvvs1ulw+etxVIiJjcYGjHMd5kZrFHvrJ4x3Xxgj4x21zrys09ZIIorTKMDmTltwnT4RMce68xYG1oTI1qW1CLLsIz/gqqyIoRrFrFCUlx7J54iVcdSNJNlp5lq5t9GwWx7YIEgICPLOWyJ5pOvyubQmXB8JjgURVB5zv0INXD5hAwZeigrqUNIKDFQW55aE1nQjgasaSeOFj0dckvuaDDMrc6XDB2q9U0EkCOBNpRFlWAwnghhGRjhdE5DPnQoiIGe/K0EhAxWzJF06C8JRLPmaBcHYVTmC1pBbn47QKx92dORj+BSbNIfN4QQRbsqIBKfNEYyCCHDcHAE917A1nIv1zewa6edCtgfzUj1yLLfghS2AE+NwwlWOoDEheECi3LPPYRXruApv3hsO+RpRUqznh5tcJ6DM1xD8DLL/sCMTEwR1I6CLj0x2GOEqh2NTjMrhkJUyaJXc77GGZaxSS8Xyw3kJFhFBTJmnIY752FQ4RVzn50JEkksmUyEpBh3KGte4yqGE1iuHQXbqgL5f2keNIZ6jE+3Xh+iVeRpRxCEvHCbkhRFlXhjBXKg55GloHcE5fkY6v3zcisqhmDFDgascQjB2VQwmXMVgcuvYEH1KtFma3OdPDbOR5krb7MBGKpgbRpS5fMzTMMncMDIhV02ENRFxXU3e3O3J5KjoEEBJKs5qLFYMxgind5g3KK37Pd4L+0eGRcwErSBmn6smytwwKmqfgzmLQj4hh60hwVumwuXjI3GXGbwoV2EuSnMVg8itowP1WSlmf+68P+7ApzFqoctOFEVJKXYbQ2kDdjmhdM0+R03rRZ8oqSBXYY7SjPJBYn7r6IDWrJT+Wsuh/Szl9/ufDWxkWIBN2til/g0oToU3qUVYTQ3TCqaifA8oXj6QcOUDoXzTAN1rT/Vf8n8V721gM/iyWyY65oxZrNKNWzmlEZuw3RBC/nVgPNw6aqb/ZZ9Z48HVZmUbFvfPWRTdL/Wvkv4vLdfi/FZvPpQAAAAASUVORK5CYII=" InformativeScreenshot="59a6134e035621f2968357b35208c5e3.png" Reference="B75FvEBI8kSzdqyS1llx2Q/_zul9FEt60uq4mUhvdwt9g" Selector="&lt;html app='chrome.exe' title='New Tab' /&gt;" Url="chrome://newtab/" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: News - Breaking News, Latest News, India News, World News, Bollywood, Sports, Bu" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="574,1407.3333333333333" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="4d80d68a-0bdc-43c7-b8e3-5aa047d74df6" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="540,1165.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:Int32" Name="counter" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[ExtractDataTable]" DisplayName="Extract Table Data" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='New column 0'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xD;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='New column 1'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xD;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column2' Name='New column 2'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xD;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column3' Name='New column 3'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xD;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column4' Name='New column 4'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xD;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='figure' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='figure' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column2' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='figure' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column3' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='figure' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column4' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='figure' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="506,192" sap2010:WorkflowViewState.IdRef="NExtractData_3" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="4d80d68a-0bdc-43c7-b8e3-5aa047d74df6" Version="V5">
+              <uix:NExtractData.Target>
+                <uix:TargetAnchorable BrowserURL="https://timesofindia.indiatimes.com/" DesignTimeRectangle="210, 458, 720, 1862" DesignTimeScaleFactor="1.5" FullSelectorArgument="&lt;webctrl class='nEjlO' parentid='app' tag='DIV' /&gt;" Guid="83ded208-a867-4d8f-ab14-f7ae7fad357a" InformativeScreenshot="1ce28452a7b435ae4674fbbd72af94e3.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='News - Breaking News, Latest News, India News, World News, Bollywood, Sports, Business and Political News | Times of India' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" />
+              </uix:NExtractData.Target>
+            </uix:NExtractData>
+            <Assign sap:VirtualizedContainerService.HintSize="506,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_2">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Int32">[counter]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Int32">0</InArgument>
+              </Assign.Value>
+            </Assign>
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[ExtractDataTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="506,793.3333333333334" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+              <ui:ForEachRow.Body>
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="504,616" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:IfElseIfV2 Condition="[counter &lt; 5]" DisplayName="Else If" sap:VirtualizedContainerService.HintSize="470,556" sap2010:WorkflowViewState.IdRef="IfElseIfV2_1">
+                      <ui:IfElseIfV2.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </ui:IfElseIfV2.Else>
+                      <ui:IfElseIfV2.ElseIfs>
+                        <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True" />
+                      </ui:IfElseIfV2.ElseIfs>
+                      <ui:IfElseIfV2.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,286.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="434,118.66666666666667" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[CurrentRow(0).ToString]" />
+                          <Assign sap:VirtualizedContainerService.HintSize="434,108" sap2010:WorkflowViewState.IdRef="Assign_1">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:Int32">[counter]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:Int32">[counter + 1]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </ui:IfElseIfV2.Then>
+                    </ui:IfElseIfV2>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEachRow.Body>
+            </ui:ForEachRow>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-11, -11, 1942, 1222" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAPrSURBVGhD7ZdZSFRRGMddW9WMgqxosbQ9SA2qh4z2KOqh1danotJKbbHloSwQF1R8UESQnhTBF18iiIogNR90ZhrHXMpxy3XMSWeycVzmi+/EPd1zz706FMzFuB/8hjv3+597zv/cc8/9rleNtxdMV/QBc8FLenI6oRlQG82A2mgG1EYzoDaaAbXRDKgNY8AwLwiMi0M40WQYQxaBIXged16Kfs5sqFu7Buq3RkHd+nWgDwzgNH8DY6Dl/DmAiQlwtrbCiNkMP00mGHr9mhwLDL58CY6mJnLsbGsj+pazMdyFCb4+0HrpItjevYNhnQ6+Jt0D85nT0JGYAD+qquDHhw/Qfu0q6Gb48229vaA+KhLs798z/QvY3r4FU9hq1kB/QQFgjFut0BF/C/SzZ8HX24nknBBN+/bCx4ULoDcjA1xOJznXl5PDdW5aFQrDej3Jf3v+nB+krw/0ZmWRPE7Ip82buGsg2A4nQBwDJSVQ4+NN8owBR0MDjDQ3g2lNOL2AnAEh17RnN4wPDpLZFHeKS2TMYiF6vIu6mTO4gRF8fcBeXk504zYbNGzfxmtwDPfuMmNoj71Oc9QAruUJux3qNqxnG09iAPly7ChMOBygmzWT/MfnCGdUCFyW0gGJ+XzoINWOdnWRcUg17XGxVINhPnWS5qgBXJudjx5yjacygOAtbdixnRx3JydTLS6xqR5Wnb8fuYtCWHJzOY1bBnpSUmR3E3cM1EdsgY6E+N+DsVqpdri6mtPKMfTqFW2DpqXjcMuA0ky5YwAxBAVCY/RORjtQXMzp5MBZF0fzieNM3i0DSrhrgHR0I47Ryu1OcoiXHQb+Z67rKQNdTx4z2p7UVE4jB74fxGHJy2PyHjPQeT+J0fakp3MaOTofPmDa9WZnM3mPGWi5cJ7Ryu0ocnQ/e8a0Q0PivMcMmFavAnC5qPZ7WRmnkQPf1OJo3BXN5D1mAMGtUwh8s0vzctgrK2mbsb4+ruzwqIEvRw7/EbtcYFy6hNOIwQEINRUG9ifV/JuBu3eYxp8P7Oc0UqylpVQvXc9S2q5cplp7RYVs3dRx6ybVYJhjztDclAZ6MzOZxi0XL3AaKVjFDr54QfRj/f2Kd8EwP5iU7hg/jUbZOgjB7VgcWI7TvpQM6Px8oT4yginMMGxv3pBqU6qXgjOJ5YlrdBSGDQaoDV3J5HGwWOvj9wQ+xEqVQN3GDeBobGTGgNVv7coVJK9oAEtY/D5QQvEjRkLt8mXQ/fQpqekHiorAkp8P/YWFZLn0pKXBp00buTYC+PUm7VeMKTxM2cB0QTOgNpoBtdEMqI1mQG00A2qjGVCb/8MA/kxX8LviF5tcqsCJ8AkDAAAAAElFTkSuQmCC" InformativeScreenshot="01d0b21f3611ddc5a9ee32768e730724.jpg" Selector="&lt;html app='chrome.exe' title='News - Breaking News, Latest News, India News, World News, Bollywood, Sports, Business and Political News | Times of India' /&gt;" Url="https://timesofindia.indiatimes.com/" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

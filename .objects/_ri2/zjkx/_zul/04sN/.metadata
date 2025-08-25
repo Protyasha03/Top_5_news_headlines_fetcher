@@ -1,0 +1,14 @@
+﻿{
+  "Name": "editable text Address a…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "04sN292HlUWwX8wmEpBmZw",
+  "Reference": "B75FvEBI8kSzdqyS1llx2Q/04sN292HlUWwX8wmEpBmZw",
+  "ParentRef": "B75FvEBI8kSzdqyS1llx2Q/_zul9FEt60uq4mUhvdwt9g",
+  "Created": "2025-08-12T20:23:15.0579123Z",
+  "Updated": "2025-08-12T20:23:15.0579123Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

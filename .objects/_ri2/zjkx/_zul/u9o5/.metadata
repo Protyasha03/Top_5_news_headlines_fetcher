@@ -1,0 +1,14 @@
+﻿{
+  "Name": "combo box Search Google…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "u9o5G1rVIkCPjIWgiqZYsg",
+  "Reference": "B75FvEBI8kSzdqyS1llx2Q/u9o5G1rVIkCPjIWgiqZYsg",
+  "ParentRef": "B75FvEBI8kSzdqyS1llx2Q/_zul9FEt60uq4mUhvdwt9g",
+  "Created": "2025-08-12T20:16:21.3270555Z",
+  "Updated": "2025-08-12T20:16:21.3270555Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
